@@ -13,4 +13,6 @@ interface ExecutorInterface
     public function execute(): void;
     public function getResponse(): ResponseInterface;
     public function shouldAdvance(): bool;
+
+    public function getNextCheck(): ?\DateTimeImmutable;
 }
